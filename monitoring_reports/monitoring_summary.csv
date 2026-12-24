@@ -1,0 +1,2 @@
+total_executions,successful_runs,failed_runs,partial_success_runs,total_inserted,rejections_across_runs,skipped_across_runs,total_duration,average_duration
+8,2,3,3,92,22,96,1.698,0.212
