@@ -182,7 +182,14 @@ GROUP BY status;
 -- MySQL Workbench does not support the :run placeholder.
 -- Using the actual successful clean-batch run ID.
 
-SET @run_id = '212c669af25b4b4ba724ed0399c88c97';
+SET @run_id = (
+    SELECT run_id
+    FROM etl_run_log
+    WHERE status = 'success'
+      AND inserted > 0
+    ORDER BY started DESC
+    LIMIT 1
+);
 
 SELECT
     run_id,
