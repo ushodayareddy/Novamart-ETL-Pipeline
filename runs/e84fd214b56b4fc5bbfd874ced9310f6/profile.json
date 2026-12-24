@@ -1,0 +1,176 @@
+{
+  "customers": {
+    "rows": 40,
+    "types": {
+      "customer_id": "str",
+      "customer_name": "str",
+      "email": "str",
+      "city": "str",
+      "registration_date": "str"
+    },
+    "nulls": {
+      "customer_id": 0,
+      "customer_name": 0,
+      "email": 0,
+      "city": 0,
+      "registration_date": 0
+    },
+    "duplicates": 0,
+    "sample": [
+      {
+        "customer_id": "1",
+        "customer_name": "Customer 1",
+        "email": "user1@example.org",
+        "city": "Hyderabad",
+        "registration_date": "2025-03-01"
+      },
+      {
+        "customer_id": "2",
+        "customer_name": "Customer 2",
+        "email": "user2@example.org",
+        "city": "Bengaluru",
+        "registration_date": "2025-03-01"
+      },
+      {
+        "customer_id": "3",
+        "customer_name": "Customer 3",
+        "email": "user3@example.org",
+        "city": "Pune",
+        "registration_date": "2025-03-01"
+      }
+    ]
+  },
+  "products": {
+    "rows": 40,
+    "types": {
+      "product_id": "str",
+      "product_name": "str",
+      "category": "str",
+      "standard_price": "str",
+      "active_flag": "str"
+    },
+    "nulls": {
+      "product_id": 0,
+      "product_name": 0,
+      "category": 0,
+      "standard_price": 0,
+      "active_flag": 0
+    },
+    "duplicates": 0,
+    "sample": [
+      {
+        "product_id": "1",
+        "product_name": "Soap1",
+        "category": "Care",
+        "standard_price": "51",
+        "active_flag": "1"
+      },
+      {
+        "product_id": "2",
+        "product_name": "Rice2",
+        "category": "Food",
+        "standard_price": "52",
+        "active_flag": "1"
+      },
+      {
+        "product_id": "3",
+        "product_name": "Tea3",
+        "category": "food",
+        "standard_price": "53",
+        "active_flag": "1"
+      }
+    ]
+  },
+  "stores": {
+    "rows": 40,
+    "types": {
+      "store_id": "str",
+      "store_name": "str",
+      "city": "str",
+      "region": "str"
+    },
+    "nulls": {
+      "store_id": 0,
+      "store_name": 0,
+      "city": 0,
+      "region": 0
+    },
+    "duplicates": 0,
+    "sample": [
+      {
+        "store_id": "1",
+        "store_name": "Mobile1",
+        "city": "Hyderabad",
+        "region": "South"
+      },
+      {
+        "store_id": "2",
+        "store_name": "Outlet2",
+        "city": "Bengaluru",
+        "region": "South"
+      },
+      {
+        "store_id": "3",
+        "store_name": "Web3",
+        "city": "Pune",
+        "region": "West"
+      }
+    ]
+  },
+  "batch2": {
+    "rows": 40,
+    "types": {
+      "order_id": "str",
+      "order_date": "str",
+      "customer_id": "str",
+      "product_id": "str",
+      "quantity": "str",
+      "unit_price": "str",
+      "discount": "str",
+      "store_id": "str"
+    },
+    "nulls": {
+      "order_id": 0,
+      "order_date": 0,
+      "customer_id": 0,
+      "product_id": 0,
+      "quantity": 0,
+      "unit_price": 0,
+      "discount": 0,
+      "store_id": 0
+    },
+    "duplicates": 0,
+    "sample": [
+      {
+        "order_id": "O21",
+        "order_date": "2026-12-22",
+        "customer_id": "21",
+        "product_id": "21",
+        "quantity": "2",
+        "unit_price": "71",
+        "discount": "5",
+        "store_id": "21"
+      },
+      {
+        "order_id": "O22",
+        "order_date": "2026-12-23",
+        "customer_id": "22",
+        "product_id": "22",
+        "quantity": "3",
+        "unit_price": "72",
+        "discount": "5",
+        "store_id": "22"
+      },
+      {
+        "order_id": "O23",
+        "order_date": "2026-12-01",
+        "customer_id": "23",
+        "product_id": "23",
+        "quantity": "4",
+        "unit_price": "73",
+        "discount": "5",
+        "store_id": "23"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "run_id": "9cc5b0fb6412412d8027aa0735f5405a",
+  "batch": "sales_orders",
+  "started": "2026-12-24T06:11:25.875917+00:00",
+  "ended": "2026-12-24T06:11:26.108493+00:00",
+  "seconds": 0.233,
+  "status": "partial_success",
+  "source_rows": 40,
+  "valid_rows": 33,
+  "rejected_rows": 7,
+  "inserted": 0,
+  "skipped": 33,
+  "updated": 0,
+  "error": ""
+}

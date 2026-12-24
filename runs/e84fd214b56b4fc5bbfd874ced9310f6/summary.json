@@ -1,0 +1,15 @@
+{
+  "run_id": "e84fd214b56b4fc5bbfd874ced9310f6",
+  "batch": "batch2",
+  "started": "2026-12-24T06:12:22.287748+00:00",
+  "ended": "2026-12-24T06:12:22.516675+00:00",
+  "seconds": 0.229,
+  "status": "partial_success",
+  "source_rows": 40,
+  "valid_rows": 39,
+  "rejected_rows": 1,
+  "inserted": 20,
+  "skipped": 19,
+  "updated": 0,
+  "error": ""
+}

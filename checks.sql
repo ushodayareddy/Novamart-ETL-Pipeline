@@ -1,0 +1,11 @@
+SELECT run_id,COUNT(*) orders_loaded,SUM(net_sales) revenue FROM sales WHERE run_id=:run GROUP BY run_id;
+SELECT order_date,SUM(net_sales) revenue FROM sales GROUP BY order_date;
+SELECT store_name,region,SUM(net_sales) revenue FROM sales JOIN stores USING(store_id) GROUP BY store_name,region;
+SELECT category,SUM(net_sales) revenue FROM sales JOIN products USING(product_id) GROUP BY category;
+SELECT product_name,SUM(net_sales) revenue FROM sales JOIN products USING(product_id) GROUP BY product_name ORDER BY revenue DESC LIMIT 5;
+SELECT s.order_id FROM sales s LEFT JOIN customers c USING(customer_id) LEFT JOIN products p USING(product_id) LEFT JOIN stores t USING(store_id) WHERE c.customer_id IS NULL OR p.product_id IS NULL OR t.store_id IS NULL;
+SELECT order_id,COUNT(*) copies FROM sales GROUP BY order_id HAVING COUNT(*)>1;
+SELECT rejection_reason,COUNT(*) rejected FROM rejected_records GROUP BY rejection_reason;
+SELECT status,COUNT(*) runs FROM etl_run_log GROUP BY status;
+SELECT run_id,source_rows,valid_rows,rejected_rows,inserted,skipped,valid_rows-inserted-skipped pending FROM etl_run_log;
+SELECT order_id FROM sales WHERE quantity<=0 OR net_sales<0 OR ROUND(quantity*unit_price-discount,2)<>ROUND(net_sales,2);

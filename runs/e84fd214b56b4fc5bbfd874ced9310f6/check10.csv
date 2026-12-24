@@ -1,0 +1,5 @@
+run_id,source_rows,valid_rows,rejected_rows,inserted,skipped,pending
+956221d86a93499abeec8747761cebe3,40,33,7,28,5,0
+9cc5b0fb6412412d8027aa0735f5405a,40,33,7,0,33,0
+e84fd214b56b4fc5bbfd874ced9310f6,40,39,1,20,19,0
+f73dab77f8324e6faa69db1bf8e51996,40,33,7,5,0,28

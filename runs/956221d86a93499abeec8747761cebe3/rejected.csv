@@ -1,0 +1,8 @@
+order_id,order_date,customer_id,product_id,quantity,unit_price,discount,store_id,rejection_reason
+O1,2026-12-02,1,1,three,51,5,1,quantity|discount
+O2,bad,2,2,3,52,5,2,date
+O3,2026-12-04,3,99,4,53,5,3,unknown product_id
+O5,2026-12-06,5,5,2,55,5,5,duplicate
+O6,2026-12-07,6,6,3,56,999,6,discount
+O7,2026-12-08,,7,4,57,5,7,missing|unknown customer_id
+O40,2026-12-18,40,40,1,90,5,40,inactive
